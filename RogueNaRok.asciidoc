@@ -12,11 +12,11 @@ Running one of the programs without arguments will trigger the help message.
 Rogue taxa are wandering taxa, that assume plenty phylogenetic positions in a set of bootstrap (or Bayesian sampled) trees. Usually ambivalent or insufficient phylogenetic signal is the reason for this phenomenon. Thereby, they decrease resolution and/or support in the consensus tree. Removing (resp. pruning) them from a tree set may produce a more informative consensus tree. 
 
 == What are specific features of your implementation/ algorithm? 
-. Optimize either support or resolution of the resulting pruned consensus tree.
-. Optimize with respect to a minimum frequency threshold for the bipartitions in the pruned consensus tree ranging between 50% (majority consensus, our default) to 100% (strict consensus). Alternatively, you can optimize the majority rule extended consensus (MRE) tree or the bipartition support of a tree collection drawn on a maximum likelihood estimate tree. 
-. Explicitly forbid to consider certain taxa for pruning as rogue taxa. 
-. Dropset size: specify the number of taxa simultaneously considered for pruning in each iteration of the algorithm. The default is 1, since this is a particularly expensive operation. However, if you specify the dropset size as <number of taxa> - 1, then the algorithm will find the most informative (resp. optimal) pruned consensus tree with respect to the given parameters.
-. Ready for multi-core machines: expensive phases of the algorithm can be executed in parallel on shared-memory machines. Advantageous for dropset sizes > 1, MRE tree optimization and data sets with more than 2,000 taxa. 
+* Optimize either support or resolution of the resulting pruned consensus tree.
+* Optimize with respect to a minimum frequency threshold for the bipartitions in the pruned consensus tree ranging between 50% (majority consensus, our default) to 100% (strict consensus). Alternatively, you can optimize the majority rule extended consensus (MRE) tree or the bipartition support of a tree collection drawn on a maximum likelihood estimate tree. 
+* Explicitly forbid to consider certain taxa for pruning as rogue taxa. 
+* Dropset size: specify the number of taxa simultaneously considered for pruning in each iteration of the algorithm. The default is 1, since this is a particularly expensive operation. However, if you specify the dropset size as <number of taxa> - 1, then the algorithm will find the most informative (resp. optimal) pruned consensus tree with respect to the given parameters.
+* Ready for multi-core machines: expensive phases of the algorithm can be executed in parallel on shared-memory machines. Advantageous for dropset sizes > 1, MRE tree optimization and data sets with more than 2,000 taxa. 
 
 
 == What programs does the suite comprise? 
