@@ -11,6 +11,7 @@ Running one of the programs without arguments will trigger the help message.
 == What are Rogue Taxa? 
 Rogue taxa are wandering taxa, that assume plenty phylogenetic positions in a set of bootstrap (or Bayesian sampled) trees. Usually ambivalent or insufficient phylogenetic signal is the reason for this phenomenon. Thereby, they decrease resolution and/or support in the consensus tree. Removing (resp. pruning) them from a tree set may produce a more informative consensus tree. 
 
+
 == What are specific features of your implementation/ algorithm? 
 * Optimize either support or resolution of the resulting pruned consensus tree.
 * Optimize with respect to a minimum frequency threshold for the bipartitions in the pruned consensus tree ranging between 50% (majority consensus, our default) to 100% (strict consensus). Alternatively, you can optimize the majority rule extended consensus (MRE) tree or the bipartition support of a tree collection drawn on a maximum likelihood estimate tree. 
