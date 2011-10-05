@@ -32,4 +32,4 @@ Rogue taxa are wandering taxa, that assume plenty phylogenetic positions in a se
 The name is an allusion to Ragnarok, the twilight/doom of the Norse gods. In mythology, a renewed and fertile world emerges from the catastrophe. This aspect reflects our hope that phylogenies pruned from rogues as suggested by our algorithm are more informative than before. 
 
 == Acknowledgement
-Some functions (and more important a lot of concepts) are derived or included from RAxML, a phylogenetic tree inference software under Maximum Likelihood by Alexandros Stamatakis. 
+Some functions (and even more important a lot of concepts) are derived or included from RAxML, a phylogenetic tree inference software under Maximum Likelihood by Alexandros Stamatakis. 
