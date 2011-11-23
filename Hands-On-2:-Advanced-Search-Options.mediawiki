@@ -35,7 +35,7 @@ You can optimize the resolution instead of the support in the consensus tree wit
 
 Furthermore, you can penalize the loss of taxa via pruning with -L "penalty".  The formula for the optimality of a dropset then is modified to 
     "support change" - ("penalty" * "taxa in dropset")
-If you want to optimize the RIC optimality criterion, use "-L 1.0 -b". For dropset size 1, this is equivalent to truncating the list of rogue taxa manually. 
+If you want to optimize the [[pruning rogues with RAxML | RIC]] optimality criterion, use "-L 1.0 -b". For dropset size 1, this is equivalent to truncating the list of rogue taxa manually. 
 
 
 == multithreaded RogueNaRok == 
