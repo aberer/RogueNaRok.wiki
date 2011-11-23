@@ -1,6 +1,6 @@
 This page provides step-by-step instructions on how to run RogueNaRok (RNR) and programs delivered with this package. It assumes, you correctly [https://github.com/aberer/RogueNaRok/wiki/FAQ:-RogueNaRok installed] RoguNaRok. 
 
-==Download==
+==Download dataset==
 
 Download this test [https://github.com/downloads/aberer/RogueNaRok/data.zip dataset] and unzip it into your RNR folder. It contains 1000 bootstrap trees (*.bs) and a maximum likelihood estimate tree (*.tre)  for an alignment with 150 taxa and an alignment with 2000 taxa. The files are in Newick format as output by [https://github.com/stamatak/standard-RAxML RAxML]. 
 
