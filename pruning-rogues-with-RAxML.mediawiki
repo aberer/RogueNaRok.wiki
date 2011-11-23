@@ -1,0 +1,11 @@
+A rogue taxon identification algorithm by Pattengale et al. is implemented in RAxML. 
+
+It can be used to determine rogue taxa in strict (STRICT_DROP) and MR (MR_DROP) consensus trees. Call RAxML  follows: 
+       /path/to/raxmlHPC-SSE3 -m GTRCAT -n tmp  -z data/150.bs  -J MR_DROP
+       /path/to/raxmlHPC-SSE3 -m GTRCAT -n tmp  -z data/150.bs  -J STRICT_DROP
+
+This algorithm is much more conservative than vanilla RogueNaRok and will only prune a set of taxa (dropset), if the number of bipartitions added to the consensus tree exceeds the number of taxa in the dropset. In other words, it identifies less rogue taxa, only the most deleterious ones. 
+
+On the plus side, it is a very fast approximation. In theory, there are instances that can be rapidly solved with this algorithm, while RogueNaRok would have to spend significant computing time (because of large -s values) in order to obtain the same result. On the other side, a support-based optimality criterion (as applied in RogueNaRok) for consensus trees is more fine grain than a resolution-based one. Another downside is that, the effect of pruning taxa on the consensus tree is not computed exactly (as in RogueNaRok) but approximated. Therefore, the algorithm errs in a small number of cases. 
+
+Practically, the algorithm mostly identifies the same rogue taxa as RogueNaRok, however it stops earlier. The algorithm implemented in RAxML works best for a strict consensus threshold. 
