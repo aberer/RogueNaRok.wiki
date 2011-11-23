@@ -1,12 +1,12 @@
 This page provides step-by-step instructions on how to run RogueNaRok (RNR) and programs delivered with this package. It assumes, you correctly [https://github.com/aberer/RogueNaRok/wiki/FAQ:-RogueNaRok installed] RoguNaRok. 
 
-===Download===
+==Download==
 Download this test [https://github.com/downloads/aberer/RogueNaRok/data.zip dataset] and unzip it into your RNR folder. It contains 1000 bootstrap trees (*.bs) and a maximum likelihood estimate tree (*.tre)  for an alignment with 150 taxa and an alignment with 2000 taxa. The files are in Newick format as output by [https://github.com/stamatak/standard-RAxML RAxML]. 
 
 == Basic analysis  ==
 Without any options provided, RNR identifies rogues that (if removed) improve the support in a majority rule (MR) consensus tree. The basic call is: 
     ./RogueNaRok -i data/150 -n runId  
-Initially, RNR states *(initScore = 0.570381, numBip=4183)*, that is, all in all there 4183 bipartitions in the tree set and the MR consensus tree has an [[RBIC]] of 57%. The file RogueNaRok_droppedRogues.runId contains the [[RogueNaRok-output]] of the rogue taxa search. We see that RNR could improve the RBIC of the consensus tree 61.7%. 
+Initially, RNR states (initScore = 0.570381, numBip=4183), that is, all in all there 4183 bipartitions in the tree set and the MR consensus tree has an [[RBIC]] of 57%. The file RogueNaRok_droppedRogues.runId contains the [[RogueNaRok-output]] of the rogue taxa search. We see that RNR could improve the RBIC of the consensus tree 61.7%. 
 
 == Pruning rogue taxa ==
 Now we want to prune the identified rogue taxa from the underlying bootstrap trees. rnr-prune takes a list of rogue taxa (one taxon per line) and a bootstrap tree collection and removes all taxa in the list from the trees. The following Linux command converts the RNR output into a list of rogue taxa: 
