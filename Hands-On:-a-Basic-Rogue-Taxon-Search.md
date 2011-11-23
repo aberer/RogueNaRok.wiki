@@ -4,4 +4,4 @@ This page provides step-by-step instructions on how to run RogueNaRok (RNR) and 
 
 2. **Basic analysis**: Without any options provided, RNR identifies rogues that (if removed) improve the support in a majority rule (MR) consensus tree. Let's examine the output:  
     ./RogueNaRok -i data/150 -n runId  
-Initially, RNR states *(initScore = 0.570381, numBip=4183)*, that is, all in all there 4183 bipartitions in the tree set and the MR consensus tree has an [RBIC](https://github.com/aberer/RogueNaRok/wiki/How-to-interpret-the-relative-biparition-information-criterion-(RBIC)) of 57%. The file RogueNaRok_droppedRogues.runId contains the [RogueNaRok-output] of the rogue taxa search. 
+Initially, RNR states *(initScore = 0.570381, numBip=4183)*, that is, all in all there 4183 bipartitions in the tree set and the MR consensus tree has an [RBIC] of 57%. The file RogueNaRok_droppedRogues.runId contains the [RogueNaRok-output] of the rogue taxa search. 
