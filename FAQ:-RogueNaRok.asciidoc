@@ -12,6 +12,10 @@ Running one of the programs without arguments will trigger the help message.
 Rogue taxa are wandering taxa, that assume plenty phylogenetic positions in a set of bootstrap (or Bayesian sampled) trees. Usually ambivalent or insufficient phylogenetic signal is the reason for this phenomenon. Thereby, they decrease resolution and/or support in the consensus tree. Removing (resp. pruning) them from a tree set may produce a more informative consensus tree. 
 
 
+== What is RogueNaRok not?
+This is important to emphasize: RogueNaRok identifies rogue taxa that fit the definition above. Every taxon that has a detrimental effect on the support in a consensus tree is considered a rogue taxon and therefore can be detected by RogueNaRok based on the bootstrap trees. Other classes of nasty taxa that produce effects like long branch attraction or problems with convergent evolution will not be detected by RogueNaRok, if they do not have a negative effect on the support. 
+
+
 == What are specific features of your implementation/ algorithm? 
 * Optimize either support or resolution of the resulting pruned consensus tree.
 * Optimize with respect to a minimum frequency threshold for the bipartitions in the pruned consensus tree ranging between 50% (majority consensus, our default) to 100% (strict consensus). Alternatively, you can optimize the majority rule extended consensus (MRE) tree or the bipartition support of a tree collection drawn on a maximum likelihood estimate tree. 
