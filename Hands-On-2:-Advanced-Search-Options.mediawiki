@@ -44,3 +44,4 @@ For datasets with more than 1000 taxa or expensive options (like -s), it may be 
     make mode=parallel clean && make mode=parallel
     ./RogueNaRok-parallel  -i data/2000.bs  -n tmp   -T 4
 
+.
