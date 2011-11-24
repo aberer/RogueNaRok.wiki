@@ -31,3 +31,4 @@ It is easy to check the resolution of this consensus tree:
 or the sum of the support: 
     cat RAxML_MajorityRuleConsensusTree.tmp  | tr "[" "\n"  | tr "]"  "\n" | grep "^[0-9]*$" | awk '{TMP+=$1} END {print TMP/100}'
 
+.
