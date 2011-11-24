@@ -43,6 +43,7 @@ If you want to optimize the [[pruning rogues with RAxML | RIC]] optimality crite
 
 For datasets with more than 1000 taxa or expensive options (like -s), it may be worthwhile to execute RogueNaRok in parallel. Compile a parallel version of RogueNaRok and execute it in parallel with the -T parameter. 
  make mode=parallel clean && make mode=parallel
+then
  ./RogueNaRok-parallel  -i data/2000.bs  -n tmp   -T 4
 
 .
