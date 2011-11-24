@@ -14,10 +14,11 @@ Alternatively, you can use RogueNaRok to determine rogue taxa that affect the su
 It is quite common to draw bipartition support of bootstrap tree onto the maximum likelihood estimate (MLE) tree (as obtained with RAxML's "-f b" option). RogueNaRok can also be used to identify rogues that affect the support values here. For this kind of rogue taxon search, provide a MLE tree with -t. Note that, this search should not be conducted with -c or -b. 
 
 Example calls for all three variants: 
- ./RogueNaRok  -i data/150.bs -c 100 -n strict<br>
- ./RogueNaRok  -i data/150.bs -c MRE -n mre<br>
- ./RogueNaRok  -i data/150.bs -n mle -t data/150.tre<br>
-
+ <nowiki>
+ ./RogueNaRok  -i data/150.bs -c 100 -n strict
+ ./RogueNaRok  -i data/150.bs -c MRE -n mre
+ ./RogueNaRok  -i data/150.bs -n mle -t data/150.tre
+</nowiki>
 Of course, if you conduct these kind of rogue taxon searches, you should use the adequate method to construct a result from the pruned bootstrap trees (e.g., in RAxML use -J STRICT, -J MRE or -f b). 
 
 == dropset size (expensive) == 
