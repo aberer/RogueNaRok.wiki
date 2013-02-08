@@ -30,7 +30,7 @@ This is important to emphasize: RogueNaRok identifies rogue taxa that fit the de
 == Relevant Publications == 
 
 * The RogueNaRok algorithm as implemented here, was accepted in Systematic Biology: 
-Andre J. Aberer, Denis Krompaß, Alexandros Stamatakis: Pruning Rogue Taxa Improves Phylogenetic Accuracy: An Efficient Algorithm and Webservice. Systematic Biology. 2012. 
+Andre J. Aberer, Denis Krompaß, Alexandros Stamatakis: [http://sysbio.oxfordjournals.org/content/early/2012/09/06/sysbio.sys078.short Pruning Rogue Taxa Improves Phylogenetic Accuracy: An Efficient Algorithm and Webservice]. Systematic Biology. 2012. 
 
 * It is an improved version of an algorithm published on IEEE BIBM 2011:  <br>
 Andre J. Aberer, Alexandros Stamatakis: "[http://sco.h-its.org/exelixis/pubs/Exelixis-RRDR-2011-9.pdf A Simple and Accurate Method for Rogue Taxon Identification]",   IEEE BIBM 2011, Atlanta, Georgia, USA, November 2011.
