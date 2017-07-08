@@ -12,6 +12,9 @@ Running one of the programs without arguments will trigger the help message.
 
 Rogue taxa are wandering taxa, that assume plenty phylogenetic positions in a set of bootstrap (or Bayesian sampled) trees. Usually ambivalent or insufficient phylogenetic signal is the reason for this phenomenon. Thereby, they decrease resolution and/or support in the consensus tree. Removing (resp. pruning) them from a tree set may produce a more informative consensus tree. 
 
+== What is the input data? ==
+
+The input needs to be a set of fully bifurcating unrooted trees in Newick format contained in one single tree file.  
 
 == What is RogueNaRok not? ==
 
